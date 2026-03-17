@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movie Website</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<nav class="navbar">
+<div class="logo">SPU ICT</div>
+<div class="menu-toggle" id="menu-toggle">☰</div>
+<ul class="nav-menu" id="nav-menu">
+<li class="dropdown">
+<a href="#">Movie</a>
+<ul class="dropdown-menu">
+
+<li><a href="#">Mayans Mc</a></li>
+<li><a href="#">Tulsa King</a></li>
+<li><a href="#">Son of anarchy</a></li>
+</ul>
+</li>
+
+<li><a href="#about">about us</a></li>
+<li><a href="#contact">Contact us</a></li>
+</ul>
+</nav>
+
+
+
+<section class="banner">
+ <h2> Series </h2>
+</section>
+<section class="container">
+
+<h2>ภาพยนตร์แนะนำ</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="https://assets.fxnetworks.com/fx/31f1463a-344c-496b-89f4-80499a19c108.jpg">
+
+<h3>Mayans Mc</h3>
+
+<button onclick="openModal('m1')">View details</button>
+
+</div>
+
+
+<div class="card">
+
+<img src="https://pixieposters.co.uk/cdn/shop/files/tulsa-king-movie-poster_890e3d73-a9b8-4682-b859-6fa604e3ef2c.jpg?v=1729976695">
+<h3>Tulsa King</h3>
+
+<button onclick="openModal('m2')">View details</button>
+
+</div>
+
+
+<div class="card">
+
+<img src="https://img.lazcdn.com/g/p/1a6e3aa08a109a841f2e77031f78c3d4.jpg_720x720q80.jpg">
+
+<h3>Son of anarchy</h3>
+
+<button onclick="openModal('m3')">View details</button>
+
+</div>
+
+</div>
+
+</section>
+
+<div id="m1" class="modal">
+
+<div class="modal-content">
+
+<span class="close" onclick="closeModal('m1')">&times;</span>
+
+<img src="https://assets.fxnetworks.com/fx/31f1463a-344c-496b-89f4-80499a19c108.jpg" class="modal-img">
+<h1>Mayans Mc</h1>
+</div>
+
+</div>
+
+
+<div id="m2" class="modal">
+
+<div class="modal-content">
+
+<span class="close" onclick="closeModal('m2')">&times;</span>
+
+<img src="https://pixieposters.co.uk/cdn/shop/files/tulsa-king-movie-poster_890e3d73-a9b8-4682-b859-6fa604e3ef2c.jpg?v=1729976695" class="modal-img">
+
+<h2>Tulsa King</h2>
+</div>
+
+</div>
+
+
+<div id="m3" class="modal">
+
+<div class="modal-content">
+
+<span class="close" onclick="closeModal('m3')">&times;</span>
+
+<img src="https://img.lazcdn.com/g/p/1a6e3aa08a109a841f2e77031f78c3d4.jpg_720x720q80.jpg" class="modal-img">
+
+<h2>Son of anarchy</h2>
+</div>
+
+</div>
+
+
+
+<!-- About -->
+
+<section class="container" id="about">
+
+<h2>About us</h2>
+
+<p>
+
+เว็บไซต์นี้สร้างขึ้นเพื่อแนะนำซีรี่ย์ที่หน้าสนใจ
+</p>
+
+</section>
+
+
+<section class="container" id="contact">
+
+<h2>Contact us</h2>
+
+<form>
+
+<input type="text" placeholder="ชื่อ-นามสกุล" required>
+
+<input type="email" placeholder="อีเมล" required>
+
+<textarea placeholder="ข้อความ"></textarea>
+
+<button type="submit">ส่งข้อมูล</button>
+
+</form>
+
+</section>
+<footer>
+
+<p>© 2025 Series By 68081489</p>
+
+<div class="social">
+
+<a href="https://www.facebook.com/SPUsripatumuniversity/">
+<img src="https://cdn-icons-png.flaticon.com/512/733/733547.png">
+</a>
+
+<a href="https://www.instagram.com/sripatum_spu/">
+<img src="https://cdn-icons-png.flaticon.com/512/733/733558.png">
+</a>
+
+<a href="https://page.line.me/fbl6004v">
+<img src="https://cdn-icons-png.flaticon.com/512/2111/2111498.png">
+</a>
+
+</div>
+</footer>
+<script>
+const toggle = document.getElementById("menu-toggle");
+const menu = document.getElementById("nav-menu");
+toggle.onclick = function(){
+menu.classList.toggle("active");
+};
+function openModal(id){
+document.getElementById(id).style.display="block";
+}
+function closeModal(id){
+document.getElementById(id).style.display="none";
+}
+</script>
+</body>
+</html>
